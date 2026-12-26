@@ -1,3 +1,10 @@
+**Deployed Project Link**
+https://talent-spotify.onrender.com
+Passwords : Mohit@24
+
+**Github Repositories Link**
+https://github.com/Mohit-Solanki-24/Talent-Spotify
+
 # DoxMind AI
 
 Ask questions across PDF and TXT files, then expand a citation to check the exact passage behind an answer. DoxMind AI combines local document search with a Groq-hosted language model in a Streamlit chat interface.
