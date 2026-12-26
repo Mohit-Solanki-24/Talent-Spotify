@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+chroma_data/
+.pytest_cache/
+.DS_Store
+# Personal notes, not part of the submission
+PLAN.md
+WALKTHROUGH.md
+GITHUB_STEPS.md

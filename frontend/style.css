@@ -1,0 +1,59 @@
+:root { --indigo:#34209B; --lilac:#DFDAFC; --line:#D9D9E3; --muted:#6B6880; }
+[data-testid="stHeader"] { background:transparent; }
+[data-testid="stDecoration"], [data-testid="stAppDeployButton"] { display:none; }
+.stMainBlockContainer { max-width:100%; padding:1rem 2rem 7rem; }
+[data-testid="stSidebar"] { width:340px !important; border-right:1px solid var(--line); }
+[data-testid="stSidebarHeader"] { height:1rem; min-height:0; margin:0; }
+.stButton button { border-radius:10px; border:1.5px solid var(--indigo); color:var(--indigo); font-weight:700; min-height:48px; }
+.stButton button p { font-weight:700; }
+.stButton button[data-testid="stBaseButton-primary"] { background:var(--indigo); color:#fff; min-height:56px; }
+.brand { display:flex; align-items:center; gap:14px; font-size:30px; font-weight:800; margin-bottom:14px; }
+.h2 { font-size:21px; font-weight:800; margin:4px 0; }
+hr.rule { border:0; border-top:1px solid var(--line); margin:4px 0; }
+
+/* Upload box */
+[data-testid="stFileUploaderDropzone"] { flex-direction:column; justify-content:center; align-items:center; gap:10px;
+  min-height:230px; background:transparent; border:2px dashed #A5A3B5; border-radius:16px; }
+[data-testid="stFileUploaderDropzone"]::before { content:"Drop files here\A PDF or TXT"; white-space:pre; text-align:center;
+  font-weight:700; line-height:2; order:0; padding-top:62px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2334209B' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 18a5 5 0 1 1 .5-10 6 6 0 0 1 11.3 2A4 4 0 0 1 17 18M12 21V11m-4 4 4-4 4 4'/%3E%3C/svg%3E") top center/60px no-repeat; }
+[data-testid="stFileUploaderDropzoneInstructions"] { display:none; }
+[data-testid="stFileUploaderDropzone"] button { font-size:0; border:1.5px solid var(--indigo); border-radius:8px; padding:10px 34px; color:var(--indigo); }
+[data-testid="stFileUploaderDropzone"] button::after { content:"Browse files"; font-size:16px; font-weight:700; }
+[data-testid="stFileUploaderDropzone"] button > * { display:none; }
+
+/* Document list */
+[class*="st-key-docrow_"] { background:#fff; border:1px solid var(--line); border-radius:10px; padding:9px 6px 9px 12px; }
+[class*="st-key-docrow_"] button { color:#756F85; border:0; min-height:32px; padding:0; width:32px; border-radius:50%; }
+[class*="st-key-docrow_"] button p { font-size:22px; line-height:1; }
+[class*="st-key-docrow_"] button:hover { background:#FEECEC; color:#B42323; }
+.doc { display:flex; align-items:center; gap:12px; }
+.doc .name { flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.badge { background:#C62F2F; color:#fff; font-size:11px; font-weight:800; border-radius:5px; width:36px; line-height:38px; text-align:center; }
+.badge.txt { background:#2457D6; }
+.tick { background:#1E9E34; color:#fff; border-radius:50%; width:22px; height:22px; flex:none; display:inline-grid; place-items:center; font-size:13px; font-weight:800; }
+.ready, .status { display:flex; align-items:center; gap:12px; color:var(--muted); }
+.status { color:inherit; }
+.dot { width:14px; height:14px; border-radius:50%; background:#1E9E34; }
+.dot.off { background:#C62F2F; }
+
+/* Header and chat */
+.title { font-size:40px; font-weight:800; line-height:1.15; }
+.sub { color:var(--muted); font-size:18px; }
+.user { margin-left:auto; width:fit-content; max-width:75%; background:var(--lilac); border-radius:12px; padding:16px 24px; white-space:pre-wrap; overflow-wrap:anywhere; }
+[class*="st-key-bot_"] { position:relative; padding-left:74px; }
+[class*="st-key-bot_"]::before { content:""; position:absolute; left:0; top:0; width:58px; height:58px; border-radius:10px;
+  background:var(--indigo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round'%3E%3Cpath fill='white' d='M12 3 3 8l9 5 9-5z'/%3E%3Cpath d='m3 12 9 5 9-5M3 16l9 5 9-5'/%3E%3C/svg%3E") center/36px no-repeat; }
+[class*="st-key-card_"] { border:1px solid var(--line); border-radius:12px; padding:14px 20px; width:fit-content; max-width:min(760px,100%); gap:12px; }
+[class*="st-key-card_src"] { width:min(760px,100%); }
+.answer { white-space:pre-wrap; overflow-wrap:anywhere; }
+[class*="st-key-card_"] [data-testid="stExpander"] details { border:1.5px solid var(--indigo); border-radius:10px; }
+[class*="st-key-card_"] summary { font-weight:700; }
+[class*="st-key-card_"] summary p { font-weight:700; }
+.snippet { color:var(--muted); overflow-wrap:anywhere; }
+[data-testid="stChatInput"] > div { border:1.5px solid #B9B7C9; border-radius:12px; background:#fff; }
+[data-testid="stChatInput"] textarea { background:#fff; }
+[data-testid="stChatInputSubmitButton"] { background:var(--indigo) !important; color:#fff !important; border-radius:8px; }
+[data-testid="stBottomBlockContainer"] { max-width:100%; padding:0 2rem 1.5rem; }
+[data-testid="stFileUploaderDropzone"] > span { align-self:center; margin:0; }
+

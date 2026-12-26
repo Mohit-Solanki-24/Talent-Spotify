@@ -1,0 +1,12 @@
+fastapi==0.168.5
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
+chromadb==1.5.9
+sentence-transformers>=5,<6
+pypdf==6.21.4
+groq==1.7.0
+python-dotenv==1.2.4
+pytest==9.2.0
+httpx==0.29.0
+streamlit==1.69.0
+requests==2.34.2
